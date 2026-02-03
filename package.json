@@ -1,0 +1,33 @@
+{
+  "name": "bsc-wallet-distributor",
+  "version": "1.0.0",
+  "description": "BNB资金分散工具 - 低关联性转账",
+  "main": "dist/index.js",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "npm run build && node dist/index.js",
+    "check": "npm run build && node dist/check-balance.js",
+    "test:gas": "npm run build && node dist/tests/test-gas.js",
+    "dev": "ts-node --esm src/index.ts",
+    "dev:check": "ts-node --esm src/check-balance.ts"
+  },
+  "keywords": [
+    "bsc",
+    "bnb",
+    "wallet",
+    "distributor"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "dotenv": "^16.3.1",
+    "ethers": "^6.10.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.2.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.3"
+  }
+}

@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.env
+data/raw-privatekey.txt
+data/target-privatekey.txt
+data/*.db
+data/*.db-journal
+*.log
+.DS_Store
+*.tsbuildinfo
